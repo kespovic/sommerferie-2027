@@ -1,2 +1,3 @@
-# sommerferie-2027
-Sommerferien 2027 – passordbeskyttet reiseside
+# Sommerferien 2027
+
+Passordbeskyttet reiseside. Innholdet i `index.html` er kryptert og kan bare leses med riktig passord.
